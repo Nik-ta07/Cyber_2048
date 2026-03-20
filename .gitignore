@@ -1,0 +1,7 @@
+*.exe
+auto_restart.py
+cyber_2048_ncat.py
+cyber_2048.py
+game2048_config.json
+persistence.reg
+server_files/
