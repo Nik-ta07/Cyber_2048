@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-03-18T15:14:14.443588",
+  "mechanisms": [
+    {
+      "type": "windows_startup_persistent",
+      "path": "C:\\Users\\user\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\persistent_shell.bat",
+      "description": "Windows startup entry for persistent shell"
+    },
+    {
+      "type": "windows_startup_restart",
+      "path": "C:\\Users\\user\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\auto_restart_game.bat",
+      "description": "Windows startup entry for auto-restart game"
+    },
+    {
+      "type": "windows_startup_game",
+      "path": "C:\\Users\\user\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\cyber_2048.bat",
+      "description": "Windows startup entry for game"
+    }
+  ]
+}
