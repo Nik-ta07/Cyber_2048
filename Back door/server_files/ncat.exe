@@ -1,5 +1,0 @@
-@echo off
-echo Netcat placeholder for educational purposes
-echo This would be the actual ncat.exe in a real scenario
-echo Downloaded from local server for Cyber Snake game
-pause
